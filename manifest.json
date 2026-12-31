@@ -1,0 +1,20 @@
+{
+  "name": "경조사 가계부",
+  "short_name": "경조사",
+  "description": "Google Sheets와 연동되는 개인 경조사(축의·부의) 기록 및 통계 가계부",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
