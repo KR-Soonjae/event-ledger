@@ -1,11 +1,13 @@
-const CACHE_NAME = "event-ledger-pwa-v1";
+const CACHE_NAME = "event-ledger-pwa-v2";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.json",
-  "./icon.svg"
+  "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
